@@ -6,10 +6,9 @@ The fused MAC computes `result = A × B + C` with a single rounding step, using 
 
 ## Flow
 
-```
 RTL (Verilog) → Synthesis (Yosys) → Floorplan → Power grid → Placement
 → Clock Tree Synthesis → Global + Detailed Routing → Fill → GDS (KLayout)
-```
+
 
 ## Final Results (2.0 ns clock)
 
@@ -67,7 +66,7 @@ synth_stat.txt   Synthesis cell statistics
 
 Requires [OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts).
 
-```bash
+bash
 # copy mydesign.v to flow/designs/src/mydesign/
 # copy config.mk and constraint.sdc to flow/designs/nangate45/mydesign/
 cd OpenROAD-flow-scripts/flow
