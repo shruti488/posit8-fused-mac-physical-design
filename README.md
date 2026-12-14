@@ -41,11 +41,19 @@ RTL (Verilog) → Synthesis (Yosys) → Floorplan → Power grid → Placement
 - Power rose **2.6×** (0.68 → 1.77 mW): ~2.5× from frequency, the rest from larger cells.
 - Flip-flop count stayed at 112. Going beyond 500 MHz needs RTL pipelining, not just PD optimization.
 
+## Layout
 
-## Repository Structure
+| Floorplan | Placement |
+|:---:|:---:|
+| <img src="floorplan.png" width="400"> | <img src="placement.png" width="400"> |
+
+| CTS | Final (routed) |
+|:---:|:---:|
+| <img src="cts.png" width="400"> | <img src="final.png" width="400"> |
 
 ## Repository Files
 
+```
 mydesign.v       Verilog source (posit MAC RTL)
 config.mk        ORFS design settings
 constraint.sdc   Timing constraints (2.0 ns clock)
@@ -53,15 +61,15 @@ synth_stat.txt   Synthesis cell statistics
 6_finish.rpt     Final timing / power / area report
 6_final.gds      Final GDSII layout
 *.png            Layout screenshots (floorplan, placement, CTS, final)
-
+```
 
 ## How to Run
 
 Requires [OpenROAD-flow-scripts](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts).
 
 ```bash
-# copy rtl/ to flow/designs/src/mydesign/
-# copy constraints/ to flow/designs/nangate45/mydesign/
+# copy mydesign.v to flow/designs/src/mydesign/
+# copy config.mk and constraint.sdc to flow/designs/nangate45/mydesign/
 cd OpenROAD-flow-scripts/flow
 source ../env.sh
 make DESIGN_CONFIG=./designs/nangate45/mydesign/config.mk
