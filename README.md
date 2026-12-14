@@ -45,13 +45,15 @@ RTL (Verilog) → Synthesis (Yosys) → Floorplan → Power grid → Placement
 
 ## Layout
 
+## Layout
+
 | Floorplan | Placement |
-|---|---|
-| ![](floorplan.png) | ![](placement.png) |
+|:---:|:---:|
+| <img src="floorplan.png" width="400"> | <img src="placement.png" width="400"> |
 
 | CTS | Final (routed) |
-|---|---|
-| ![](cts.png) | ![](final.png) |
+|:---:|:---:|
+| <img src="cts.png" width="400"> | <img src="final.png" width="400"> |
 
 ## Repository Structure
 
