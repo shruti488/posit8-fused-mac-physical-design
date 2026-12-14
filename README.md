@@ -42,9 +42,6 @@ RTL (Verilog) → Synthesis (Yosys) → Floorplan → Power grid → Placement
 - Flip-flop count stayed at 112. Going beyond 500 MHz needs RTL pipelining, not just PD optimization.
 
 ## Layout
-
-## Layout
-
 ## Layout
 
 | Floorplan | Placement |
