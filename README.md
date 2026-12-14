@@ -41,16 +41,6 @@ RTL (Verilog) → Synthesis (Yosys) → Floorplan → Power grid → Placement
 - Power rose **2.6×** (0.68 → 1.77 mW): ~2.5× from frequency, the rest from larger cells.
 - Flip-flop count stayed at 112. Going beyond 500 MHz needs RTL pipelining, not just PD optimization.
 
-## Layout
-## Layout
-
-| Floorplan | Placement |
-|:---:|:---:|
-| <img src="floorplan.png" width="400"> | <img src="placement.png" width="400"> |
-
-| CTS | Final (routed) |
-|:---:|:---:|
-| <img src="cts.png" width="400"> | <img src="final.png" width="400"> |
 
 ## Repository Structure
 
