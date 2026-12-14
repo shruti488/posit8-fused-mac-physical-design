@@ -43,23 +43,28 @@ RTL (Verilog) → Synthesis (Yosys) → Floorplan → Power grid → Placement
 
 ## Layout
 
+## Layout
+
 | Floorplan | Placement |
 |---|---|
-| ![](images/floorplan.png) | ![](images/placement.png) |
+| ![](floorplan.png) | ![](placement.png) |
 
 | CTS | Final (routed) |
 |---|---|
-| ![](images/cts.png) | ![](images/final.png) |
+| ![](cts.png) | ![](final.png) |
 
 ## Repository Structure
 
-```
-rtl/          Verilog source
-constraints/  config.mk (ORFS settings) and constraint.sdc (timing)
-reports/      Synthesis statistics and final timing/power report
-gds/          Final GDSII layout
-images/       Layout screenshots
-```
+## Repository Files
+
+mydesign.v       Verilog source (posit MAC RTL)
+config.mk        ORFS design settings
+constraint.sdc   Timing constraints (2.0 ns clock)
+synth_stat.txt   Synthesis cell statistics
+6_finish.rpt     Final timing / power / area report
+6_final.gds      Final GDSII layout
+*.png            Layout screenshots (floorplan, placement, CTS, final)
+
 
 ## How to Run
 
